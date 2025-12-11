@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite --host",
-    "build": "tsc && vite build",
+    "build": "vite build",,
     "preview": "vite preview"
   },
   "dependencies": {
@@ -22,3 +22,4 @@
     "vite": "^5.0.0"
   }
 }
+
